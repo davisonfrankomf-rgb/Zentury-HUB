@@ -187,10 +187,4 @@
     c.addEventListener("pointerleave", function () { c.style.transform = ""; });
   });
 
-  // hero sculpture follows pointer
-  var art = document.querySelector(".sculpt");
-  window.addEventListener("pointermove", function (e) {
-    var x = e.clientX / window.innerWidth - 0.5, y = e.clientY / window.innerHeight - 0.5;
-    art.style.transform = "perspective(1000px) rotateY(" + x * 14 + "deg) rotateX(" + -y * 10 + "deg)";
-  }, { passive: true });
 })();

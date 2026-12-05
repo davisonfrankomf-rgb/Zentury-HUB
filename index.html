@@ -29,6 +29,7 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Zentury","url":"https://zentury-hub.vercel.app/","logo":"https://zentury-hub.vercel.app/logo.svg","telephone":"+352661467310","areaServed":["PT","BR","EU"],"knowsLanguage":["pt-PT","pt-BR","en","es"],"description":"Criação de sites, SEO, funis de vendas e atendimento com inteligência artificial para pequenos e médios negócios.","serviceType":["Web design","SEO","Funil de vendas","Agente de IA para atendimento"]}
 </script>
 <script src="script.js" defer></script>
+<script src="globe.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Saltar para o conteúdo</a>
@@ -89,32 +90,7 @@
 
   <div class="hero-art" aria-hidden="true">
     <div class="orbit"></div>
-    <svg class="sculpt" viewBox="0 0 400 400">
-      <defs>
-        <linearGradient id="zFace" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#f7f8f9"/>
-          <stop offset=".35" stop-color="#b9bec5"/>
-          <stop offset=".48" stop-color="#4c5158"/>
-          <stop offset=".6" stop-color="#dfe2e6"/>
-          <stop offset=".8" stop-color="#8a9098"/>
-          <stop offset="1" stop-color="#eef0f2"/>
-        </linearGradient>
-        <linearGradient id="zSide" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#3a3e44"/><stop offset="1" stop-color="#101215"/>
-        </linearGradient>
-        <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-          <stop offset=".5" stop-color="#fff" stop-opacity=".75"/>
-          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-          <animateTransform attributeName="gradientTransform" type="translate" values="-420 0; 420 0; 420 0" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
-        </linearGradient>
-        <clipPath id="zClip"><path d="M88 88h224v52L178 268h134v52H88v-52l134-128H88z"/></clipPath>
-      </defs>
-      <path d="M102 102h224v52L192 282h134v52H102v-52l134-128H102z" fill="url(#zSide)"/>
-      <path d="M88 88h224v52L178 268h134v52H88v-52l134-128H88z" fill="url(#zFace)"/>
-      <rect x="0" y="60" width="160" height="300" fill="url(#shine)" clip-path="url(#zClip)" transform="skewX(-18)"/>
-      <path d="M88 88h224v52L178 268h134v52H88v-52l134-128H88z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.2"/>
-    </svg>
+    <canvas class="globe" id="globe" role="img" aria-label="Globo com conexões entre Portugal, Europa e o mundo"></canvas>
     <span class="spark s1"></span><span class="spark s2"></span>
   </div>
 

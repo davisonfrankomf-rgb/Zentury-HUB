@@ -69,9 +69,8 @@ a:hover .arr{transform:translate(2px,-2px)}
 @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 
 .hero-art{position:relative;aspect-ratio:1;width:100%;max-width:520px;justify-self:center;opacity:0;animation:fade 1.2s .3s forwards}
-.sculpt{position:relative;width:100%;height:100%;filter:drop-shadow(0 40px 60px rgba(0,0,0,.6));animation:float 7s ease-in-out infinite;transform-style:preserve-3d;transition:transform .2s ease-out}
-@keyframes float{50%{translate:0 -14px}}
-.orbit{position:absolute;inset:-6%;border-radius:50%;border:1px solid rgba(255,255,255,.18);border-left-color:transparent;border-bottom-color:transparent;animation:spin 26s linear infinite}
+.globe{position:relative;display:block;width:100%;height:100%;filter:drop-shadow(0 40px 60px rgba(0,0,0,.55))}
+.orbit{position:absolute;inset:4%;border-radius:50%;border:1px solid rgba(255,255,255,.18);border-left-color:transparent;border-bottom-color:transparent;animation:spin 26s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .spark{position:absolute;width:22px;height:22px;background:#fff;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:twinkle 3.2s ease-in-out infinite}
 .s1{right:2%;top:42%}.s2{left:6%;top:8%;width:12px;height:12px;animation-delay:1.4s}
@@ -188,6 +187,9 @@ a:hover .arr{transform:translate(2px,-2px)}
   .steps li:nth-child(4)::before{display:none}
   .cta{grid-template-columns:1fr 1fr}
   .cta-title{grid-column:1/-1}
+  .hero{grid-template-columns:1fr;padding-top:120px;min-height:auto;gap:10px}
+  .hero-art{max-width:520px;margin-top:10px}
+  .avail{position:static;text-align:left;margin-top:10px}
 }
 @media (max-width:860px){
   .nav{position:fixed;inset:0 0 auto;top:0;flex-direction:column;gap:0;padding:90px var(--pad) 30px;background:rgba(21,23,27,.97);backdrop-filter:blur(16px);transform:translateY(-110%);transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:-1;border-bottom:1px solid var(--line)}
@@ -196,9 +198,8 @@ a:hover .arr{transform:translate(2px,-2px)}
   .nav a::after{display:none}
   .burger{display:block}
   .header .pill{display:none}
-  .hero{grid-template-columns:1fr;padding-top:110px;min-height:auto;gap:0}
-  .hero-art{grid-row:1;max-width:320px;margin-bottom:-10px}
-  .avail{position:static;text-align:left;margin-top:40px}
+  .hero{padding-top:104px}
+  .hero-art{max-width:400px}
   .pillars{grid-template-columns:1fr 1fr}
   .pillar:nth-child(3){border-left:0}
   .pillar:nth-child(n+3){border-top:1px solid var(--line)}
