@@ -51,8 +51,8 @@ a:hover .arr{transform:translate(2px,-2px)}
 /* hero */
 .hero{position:relative;max-width:var(--max);margin:0 auto;min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:20px;padding:120px var(--pad) 60px}
 .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
-.display{font:400 clamp(64px,11.5vw,168px)/.88 var(--display);text-transform:uppercase;letter-spacing:-.005em}
-.display .line{display:block;overflow:hidden;padding-bottom:.04em}
+.display{font:400 clamp(40px,7.4vw,118px)/.9 var(--display);text-transform:uppercase;letter-spacing:-.005em}
+.display .line{display:block;overflow:hidden;padding-bottom:.04em;white-space:nowrap}
 .display .line>span{display:block;background:inherit;-webkit-background-clip:text;background-clip:text;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
 .display .line:nth-child(2)>span{animation-delay:.12s}
 .display .line:nth-child(3)>span{animation-delay:.24s}
@@ -207,6 +207,7 @@ a:hover .arr{transform:translate(2px,-2px)}
 @media (max-width:640px){
   .work,.caps-grid,.side{grid-template-columns:1fr}
   .work .card:last-child{grid-column:auto}
+  .display{font-size:12.6vw}
   .card{min-height:380px}
   .steps{grid-template-columns:1fr}
   .steps li{border-left:0!important;border-top:1px solid var(--line)}
