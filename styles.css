@@ -324,6 +324,7 @@ a:hover .arr{transform:translate(2px,-2px)}
 .view-link{margin-top:auto;padding-top:18px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .view-link:hover{color:var(--accent-soft)}
 .pf-cta{grid-template-columns:1.25fr 1fr}
+.projects .project:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 14px)}
 @media (min-width:861px) and (max-width:1180px){
   .nav{gap:20px}
   .nav a{font-size:12px;letter-spacing:.08em}
@@ -333,6 +334,7 @@ a:hover .arr{transform:translate(2px,-2px)}
 }
 @media (max-width:860px){
   .projects{grid-template-columns:1fr;gap:22px;padding-top:44px}
+  .projects .project:last-child:nth-child(odd){width:auto;justify-self:stretch}
   .pf-hero{padding-top:120px}
   .pf-cta{grid-template-columns:1fr}
 }
