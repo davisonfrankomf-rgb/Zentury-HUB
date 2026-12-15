@@ -270,6 +270,7 @@ a:hover .arr{transform:translate(2px,-2px)}
 .panel-s{height:auto}
 @media (max-width:1080px){
   .card{min-height:0}
+  .side{grid-template-columns:1fr}
 }
 @media (max-width:860px){
   .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
