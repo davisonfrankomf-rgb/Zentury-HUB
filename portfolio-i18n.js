@@ -8,6 +8,7 @@ window.ZPAGE = {
     p1d: "Página de vendas de um devocional bíblico de 30 dias para homens, com app no celular e lembrete diário.",
     p2d: "Landing page de um devocional cristão de 30 dias para mulheres, com uma identidade suave e compra direta pelo celular.",
     p3d: "Página de vendas de um serviço de currículo no padrão europeu, com LinkedIn otimizado e entrega em 24 horas, em vários idiomas.", tLang: "Multilíngue",
+    p4d: "Site de uma esteticista em Jaraguá (GO), com serviços, galeria e agendamento pelo WhatsApp.", tSite: "Site institucional", tWa: "Agendamento por WhatsApp",
     pfCtaT: "Quer um site assim para o seu negócio?", pfCtaP: "Conte o que você faz e onde quer chegar. Respondemos com uma proposta sob medida."
   },
   en: {
@@ -19,6 +20,7 @@ window.ZPAGE = {
     p1d: "Sales page for a 30-day Bible devotional for men, with a mobile app and a daily reminder.",
     p2d: "Landing page for a 30-day Christian devotional for women, with a soft identity and checkout straight from the phone.",
     p3d: "Sales page for a European-standard CV service, with an optimised LinkedIn profile and 24-hour delivery, in several languages.", tLang: "Multilingual",
+    p4d: "Website for a beautician in Jaraguá, Brazil, with services, a gallery and WhatsApp booking.", tSite: "Business website", tWa: "WhatsApp booking",
     pfCtaT: "Want a site like this for your business?", pfCtaP: "Tell us what you do and where you want to go. We reply with a tailored proposal."
   },
   es: {
@@ -30,6 +32,7 @@ window.ZPAGE = {
     p1d: "Página de ventas de un devocional bíblico de 30 días para hombres, con app en el móvil y recordatorio diario.",
     p2d: "Landing page de un devocional cristiano de 30 días para mujeres, con una identidad suave y compra directa desde el móvil.",
     p3d: "Página de ventas de un servicio de CV en formato europeo, con LinkedIn optimizado y entrega en 24 horas, en varios idiomas.", tLang: "Multilingüe",
+    p4d: "Web de una esteticista en Jaraguá (Brasil), con servicios, galería y reservas por WhatsApp.", tSite: "Web corporativa", tWa: "Reservas por WhatsApp",
     pfCtaT: "¿Quiere una web así para su negocio?", pfCtaP: "Cuéntenos qué hace y a dónde quiere llegar. Respondemos con una propuesta a medida."
   }
 };
