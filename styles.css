@@ -261,6 +261,40 @@ a:hover .arr{transform:translate(2px,-2px)}
   .block-head{flex-direction:column}
 }
 
+/* mobile polish */
+.card p{max-width:min(30ch,calc(100% - 62px))}
+.card{justify-content:flex-start}
+.card h3{margin-top:auto}
+.mock{position:relative;inset:auto;height:auto;margin-bottom:26px}
+.browser,.panel-f{height:260px}
+.panel-s{height:auto}
+@media (max-width:1080px){
+  .card{min-height:0}
+}
+@media (max-width:860px){
+  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .block-head .label.link,.contact a,.footer a{display:inline-flex;align-items:center;min-height:44px}
+  .contact{gap:4px}
+}
+@media (max-width:420px){
+  .pillar{padding:26px 12px;gap:8px}
+  .pillar strong{font-size:25px}
+  .pillar span{font-size:12.5px}
+  .pf li{width:calc(var(--w) * .45 + 55%)}
+  .pf li span{font-size:10.5px}
+  .panel-f{height:240px}
+  .browser{height:auto;min-height:240px}
+}
+@media (max-width:380px){
+  .header{gap:10px}
+  .header-end{gap:8px}
+  .brand{gap:8px}
+  .brand-mark{width:30px;height:30px}
+  .brand{min-height:44px}
+  .brand-word{font-size:15px;letter-spacing:.1em}
+  .card{padding:18px 18px 22px}
+}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
