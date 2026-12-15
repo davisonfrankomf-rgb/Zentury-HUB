@@ -3,13 +3,13 @@
     "pt-BR": {
       _title: "Zentury — Sites, funis e SEO para negócios",
       _desc: "A Zentury redesenha a imagem digital do seu negócio: site profissional, SEO e funil de vendas em uma só estrutura.",
-      skip: "Pular para o conteúdo", nav1: "Soluções", nav2: "Serviços", nav3: "Processo", nav4: "Contato", langLabel: "Idioma", talk: "Vamos conversar",
+      skip: "Pular para o conteúdo", nav1: "Soluções", nav2: "Serviços", nav3: "Processo", nav4: "Contato", nav5: "Portfólio", langLabel: "Idioma", talk: "Vamos conversar",
       kicker: "Estruturas digitais para negócios", h1a: "Seu negócio", h1b: "merece ser", h1c: "escolhido à", h1d: "primeira vista.",
       lead: "Um site que transmite confiança, uma mensagem que se entende na hora e um caminho claro até o contato. Tudo pensado para o cliente escolher você.",
       cta1: "Quero uma proposta", cta2: "Falar com a gente", availA: "Agenda aberta para", availB: "Novos projetos", availC: "Brasil, Portugal e Europa",
       p1: "Clareza", p1t: "Uma mensagem que se entende em segundos", p2: "Confiança", p2t: "Design que transmite o valor real do serviço",
       p3: "Velocidade", p3t: "Páginas leves que abrem bem no celular", p4: "Presença", p4t: "Encontrado no Google, no idioma de quem procura",
-      buildT: "O que construímos", buildL: "Pedir uma proposta",
+      buildT: "O que construímos", buildL: "Pedir uma proposta", buildP: "Ver portfólio",
       w1: "Site profissional", w1t: "Rápido, responsivo e pensado para busca e conversão.",
       w2: "Funil de vendas", w2t: "Um caminho claro do primeiro clique até o contato.",
       w3: "SEO e presença no Google", w3t: "Para o seu negócio ser encontrado no Google e escolhido antes dos outros.",
@@ -41,13 +41,13 @@
     en: {
       _title: "Zentury — Websites, funnels and SEO for businesses",
       _desc: "Zentury redesigns your business's digital image: professional website, SEO and sales funnel in one connected system.",
-      skip: "Skip to content", nav1: "Solutions", nav2: "Services", nav3: "Process", nav4: "Contact", langLabel: "Language", talk: "Let's talk",
+      skip: "Skip to content", nav1: "Solutions", nav2: "Services", nav3: "Process", nav4: "Contact", nav5: "Portfolio", langLabel: "Language", talk: "Let's talk",
       kicker: "Digital systems for businesses", h1a: "Your business", h1b: "deserves to be", h1c: "chosen at", h1d: "first sight.",
       lead: "A website that builds trust, a message people get instantly and a clear path to contact. All designed so clients choose you.",
       cta1: "Get a proposal", cta2: "Talk to us", availA: "Now booking", availB: "New projects", availC: "Portugal and Europe",
       p1: "Clarity", p1t: "A message people get in seconds", p2: "Trust", p2t: "Design that shows the real value of your service",
       p3: "Speed", p3t: "Light pages that load fast on mobile", p4: "Presence", p4t: "Found on Google, in your visitor's language",
-      buildT: "What we build", buildL: "Request a proposal",
+      buildT: "What we build", buildL: "Request a proposal", buildP: "View portfolio",
       w1: "Website", w1t: "Fast, responsive and built for search and conversion.",
       w2: "Sales funnel", w2t: "A clear path from the first click to the first contact.",
       w3: "SEO and Google presence", w3t: "So your business is found on Google and chosen before the others.",
@@ -79,13 +79,13 @@
     es: {
       _title: "Zentury — Webs, embudos y SEO para negocios",
       _desc: "Zentury rediseña la imagen digital de su negocio: web profesional, SEO y embudo de ventas en una sola estructura.",
-      skip: "Saltar al contenido", nav1: "Soluciones", nav2: "Servicios", nav3: "Proceso", nav4: "Contacto", langLabel: "Idioma", talk: "Hablemos",
+      skip: "Saltar al contenido", nav1: "Soluciones", nav2: "Servicios", nav3: "Proceso", nav4: "Contacto", nav5: "Portafolio", langLabel: "Idioma", talk: "Hablemos",
       kicker: "Estructuras digitales para negocios", h1a: "Su negocio", h1b: "merece ser", h1c: "elegido a", h1d: "primera vista.",
       lead: "Una web que transmite confianza, un mensaje que se entiende al instante y un camino claro hasta el contacto. Todo pensado para que el cliente le elija.",
       cta1: "Quiero una propuesta", cta2: "Hablar con nosotros", availA: "Agenda abierta para", availB: "Nuevos proyectos", availC: "Portugal y Europa",
       p1: "Claridad", p1t: "Un mensaje que se entiende en segundos", p2: "Confianza", p2t: "Diseño que transmite el valor real del servicio",
       p3: "Velocidad", p3t: "Páginas ligeras que cargan bien en el móvil", p4: "Presencia", p4t: "Visible en Google, en el idioma de quien busca",
-      buildT: "Lo que construimos", buildL: "Pedir una propuesta",
+      buildT: "Lo que construimos", buildL: "Pedir una propuesta", buildP: "Ver portafolio",
       w1: "Web profesional", w1t: "Rápida, adaptable y pensada para búsqueda y conversión.",
       w2: "Embudo de ventas", w2t: "Un camino claro del primer clic al contacto.",
       w3: "SEO y presencia en Google", w3t: "Para que su negocio aparezca en Google y sea elegido antes que los demás.",
@@ -121,6 +121,8 @@
     _wa: "Olá! Vi o site da Zentury e quero melhorar a imagem digital do meu negócio." };
   nodes.forEach(function (n) { base[n.dataset.i18n] = n.textContent; });
   D["pt-PT"] = base;
+  var P = window.ZPAGE || {};
+  for (var pl in P) { if (D[pl]) { for (var pk in P[pl]) D[pl][pk] = P[pl][pk]; } }
 
   function pick() {
     var saved = null;
